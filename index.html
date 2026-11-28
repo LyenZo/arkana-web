@@ -27,9 +27,6 @@
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
     <nav id="nav" class="nav" aria-label="Principal">
       <a href="#inicio" data-route="inicio">Inicio</a>
-      <a href="#cartas" data-route="cartas">Cartas</a>
-      <a href="#servicios" data-route="servicios">Servicios</a>
-      <a href="#jugador" data-route="jugador">Portal del jugador</a>
       <a href="#admin" data-route="admin" class="admin-link" hidden>Administración</a>
       <a class="btn btn-small btn-ghost" href="downloads/arkana.apk" download="Arkana.apk">Descargar APK</a>
       <button id="install-btn" class="btn btn-small btn-gold" type="button" hidden>Instalar app</button>
@@ -71,24 +68,6 @@
             <li><span class="step-n">3</span><h3>Encuentra rival</h3><p>La cola de emparejamiento te une con otro jugador conectado.</p></li>
             <li><span class="step-n">4</span><h3>Combate</h3><p>Ataca, defiende o usa la habilidad de tu carta. El servidor aplica las reglas y decide al ganador.</p></li>
           </ol>
-        </section>
-
-        <section class="block" aria-labelledby="elem-title">
-          <p class="eyebrow">Reglas</p>
-          <h2 id="elem-title">Cinco elementos, un ciclo de ventajas</h2>
-          <p class="muted">Cada elemento hace el doble de daño al siguiente del ciclo y la mitad al anterior. Los multiplicadores se leen en vivo desde el API.</p>
-          <div class="cycle" id="element-cycle"></div>
-        </section>
-
-        <section class="block" aria-labelledby="destacadas-title">
-          <div class="block-head">
-            <div>
-              <p class="eyebrow">Colección</p>
-              <h2 id="destacadas-title">Cartas destacadas</h2>
-            </div>
-            <a class="btn btn-ghost btn-small" href="#cartas">Ver todo el catálogo</a>
-          </div>
-          <div class="card-grid" id="featured-cards"><p class="muted">Cargando cartas…</p></div>
         </section>
 
         <section class="block" id="descarga" aria-labelledby="descarga-title">
