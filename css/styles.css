@@ -189,8 +189,12 @@ code { font-size: 13px; color: var(--violet); background: rgba(184, 148, 255, 0.
 .download img { border-radius: 24px; flex: none; }
 .download-copy { flex: 1; }
 .install-steps { color: var(--muted); margin: 8px 0 0; padding-left: 22px; }
+.apk-options { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0; }
+.apk-card { background: rgba(11, 6, 24, 0.55); border: 1px solid var(--line-soft); border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.apk-card h3 { color: var(--gold); margin: 0; }
+.apk-card p { flex: 1; font-size: 15px; }
 .install-steps li { margin-bottom: 4px; }
-@media (max-width: 720px) { .download { flex-direction: column; text-align: center; } .install-steps { text-align: left; } }
+@media (max-width: 720px) { .download { flex-direction: column; text-align: center; } .install-steps, .apk-card { text-align: left; } .apk-options { grid-template-columns: 1fr; } }
 
 /* ---------- Equipo ---------- */
 .team { list-style: none; padding: 0; margin: 20px 0 16px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }

@@ -26,9 +26,7 @@
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
     <nav id="nav" class="nav" aria-label="Principal">
-      <a href="#inicio" data-route="inicio">Inicio</a>
-      <a href="#admin" data-route="admin" class="admin-link" hidden>Administración</a>
-      <a class="btn btn-small btn-ghost" href="downloads/arkana.apk" download="Arkana.apk">Descargar APK</a>
+      <a class="btn btn-small btn-ghost" href="#descarga">Descargar APK</a>
       <button id="install-btn" class="btn btn-small btn-gold" type="button" hidden>Instalar app</button>
     </nav>
   </header>
@@ -43,12 +41,11 @@
         <div class="hero-bg" aria-hidden="true"></div>
         <div class="hero-inner">
           <div class="hero-copy">
-            <p class="eyebrow">Proyecto Integrador · UTVT</p>
             <h1 id="hero-title" class="sr-only">Arkana</h1>
-            <img class="hero-logo" src="assets/img/logo.png" alt="Arkana" width="520" height="260">
+            <img class="hero-logo" src="assets/img/logo.png" alt="Arkana" width="520" height="219">
             <p class="lead">El juego de cartas coleccionables donde cada carta física lleva un chip NFC. Escanéala con tu teléfono, arma tu equipo de cinco y enfréntate a otro jugador en tiempo real.</p>
             <div class="actions">
-              <a class="btn btn-gold" href="downloads/arkana.apk" download="Arkana.apk" type="application/vnd.android.package-archive">Descargar APK para Android</a>
+              <a class="btn btn-gold" href="#descarga">Descargar para Android</a>
             </div>
           </div>
           <div class="hero-art" aria-hidden="true">
@@ -57,6 +54,7 @@
           </div>
         </div>
       </div>
+
 
 
         <section class="block" aria-labelledby="como-title">
@@ -70,22 +68,32 @@
           </ol>
         </section>
 
+
+    
         <section class="block" id="descarga" aria-labelledby="descarga-title">
           <div class="download">
             <img src="assets/icons/icon-192.png" alt="" width="120" height="120">
             <div class="download-copy">
               <p class="eyebrow">Aplicación para Android</p>
               <h2 id="descarga-title">Descarga Arkana en tu teléfono</h2>
-              <p class="muted">La aplicación móvil escanea tus cartas con NFC, arma tu equipo y te enfrenta a otros jugadores en tiempo real. Requiere Android con NFC.</p>
+              <p class="muted">Elige la versión que quieras instalar.</p>
+              <div class="apk-options">
+                <article class="apk-card">
+                  <h3>Versión con cartas NFC</h3>
+                  <p class="muted">Escanea tus cartas físicas con NFC, arma tu equipo y combate. Requiere Android con NFC.</p>
+                  <a class="btn btn-gold" href="downloads/arkana.apk" download="Arkana.apk" type="application/vnd.android.package-archive">Descargar APK con NFC</a>
+                </article>
+                <article class="apk-card">
+                  <h3>Versión sin cartas</h3>
+                  <p class="muted">Juega sin necesidad de cartas físicas ni NFC. Ideal para probar Arkana en cualquier teléfono Android.</p>
+                  <a class="btn btn-ghost" href="downloads/arkana_2.apk" download="Arkana_sin_cartas.apk" type="application/vnd.android.package-archive">Descargar APK sin cartas</a>
+                </article>
+              </div>
               <ol class="install-steps">
                 <li>Descarga el archivo APK desde tu teléfono.</li>
                 <li>Ábrelo y, si Android lo pide, permite instalar aplicaciones de esta fuente.</li>
-                <li>Abre Arkana, crea tu cuenta y escanea tu primera carta.</li>
+                <li>Abre Arkana y crea tu cuenta o inicia sesión.</li>
               </ol>
-              <div class="actions">
-                <a class="btn btn-gold" href="downloads/arkana.apk" download="Arkana.apk" type="application/vnd.android.package-archive">Descargar APK</a>
-                <a class="btn btn-ghost" href="https://github.com/ProyectoArkana/ArkanaMobile" rel="noopener" target="_blank">Ver código fuente</a>
-              </div>
             </div>
           </div>
         </section>
@@ -128,7 +136,7 @@
       </div>
     </section>
 
-    <!-- ============ SERVICIOS DESARROLLADOS ============ c:\ArkanaMobile\android\app\build\outputs\apk\release\app-release.apk-->
+    <!-- ============ SERVICIOS DESARROLLADOS ============ -->
     <section class="view" data-view="servicios" aria-labelledby="serv-title" hidden>
       <div class="container page">
         <p class="eyebrow">Servicios desarrollados</p>

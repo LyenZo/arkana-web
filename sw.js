@@ -2,7 +2,7 @@
 // - La interfaz y el arte se guardan al instalar: el sitio abre sin conexión.
 // - Los datos públicos del API (/api/public, /health) usan "red primero" con copia de respaldo.
 // - Las rutas con sesión (/api/auth, /api/users, /api/cards, /api/admin) nunca se guardan en caché.
-const VERSION = 'arkana-web-v2';
+const VERSION = 'arkana-web-v3';
 const SHELL = `${VERSION}-shell`;
 const DATA = `${VERSION}-data`;
 
